@@ -46,6 +46,7 @@ COMMITMENT MODE
 - There is no setting to change this</description>
   <supportedVersions>
     <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <modDependencies />
   <loadAfter />
