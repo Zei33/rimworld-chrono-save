@@ -1,4 +1,4 @@
-Chrono Guardado [1.6] (Chrono Save)
+Chrono Guardado [1.6/1.7] (Chrono Save)
 
 [h1]Chrono Guardado[/h1]
 

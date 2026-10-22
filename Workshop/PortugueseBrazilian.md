@@ -1,4 +1,4 @@
-Chrono Salvamento [1.6] (Chrono Save)
+Chrono Salvamento [1.6/1.7] (Chrono Save)
 
 [h1]Chrono Salvamento[/h1]
 

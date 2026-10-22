@@ -1,4 +1,4 @@
-Chrono Zapis [1.6] (Chrono Save)
+Chrono Zapis [1.6/1.7] (Chrono Save)
 
 [h1]Chrono Zapis[/h1]
 

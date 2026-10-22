@@ -1,4 +1,4 @@
-Sauvegarde Chrono [1.6] (Chrono Save)
+Sauvegarde Chrono [1.6/1.7] (Chrono Save)
 
 [h1]Sauvegarde Chrono[/h1]
 
