@@ -62,6 +62,15 @@ Bitte melden Sie alle Probleme an https://github.com/Zei33/rimworld-chrono-save/
 
 [hr][/hr] 
 
+[img]https://api.p.hex.pro/media/edfb2e12a48cc1e5387342744fd4c44a9359b17866a73c0dc23e45cd48eacf4a.png[/img]
+
+[b]Diese Mod unterstützen[/b]
+Bezahlt wird die Zeit dafür durch die Software, die ich bei [url=https://hex.pro]Hex Pro[/url] schreibe.
+[url=https://apps.hex.pro/sol?from=rimworld]Sol Alarm[/url]: Der Wecker, den man nicht austricksen kann. iPhone · iPad · iOS 26.1+ · Bald für Android. Bald im App Store.
+[i]Ein Blick auf die App genügt mir schon, und auch der ist völlig freiwillig.[/i]
+
+[hr][/hr] 
+
 Schauen Sie sich meine anderen Mods an:
 
 [h3][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3538863870]Einfache Verbesserung[/url][/h3]

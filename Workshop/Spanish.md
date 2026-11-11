@@ -62,6 +62,15 @@ Por favor, reporta cualquier problema en https://github.com/Zei33/rimworld-chron
 
 [hr][/hr] 
 
+[img]https://api.p.hex.pro/media/953a3b6a712236f5b169bba9f811a7c8ab8fb8afa67efc04d44be3d3a55b669e.png[/img]
+
+[b]Apoyar este mod[/b]
+El tiempo que dedico a esto lo paga el software que escribo en [url=https://hex.pro]Hex Pro[/url].
+[url=https://apps.hex.pro/es/sol?from=rimworld]Sol Alarm[/url]: La alarma que no puedes engañar. iPhone · iPad · iOS 26.1+ · Próximamente en Android. Próximamente en el App Store.
+[i]Con mirar la app me basta, y ni eso es obligatorio.[/i]
+
+[hr][/hr] 
+
 Echa un vistazo a mis otros mods:
 
 [h3][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3538863870]Mejora Simple[/url][/h3]

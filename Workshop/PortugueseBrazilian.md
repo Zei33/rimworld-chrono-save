@@ -62,6 +62,15 @@ Por favor, reporte quaisquer problemas em https://github.com/Zei33/rimworld-chro
 
 [hr][/hr] 
 
+[img]https://api.p.hex.pro/media/5f40734bf1af3b65afad69afed6cab358d877599aaa6b628326ee0c1f49a9a2a.png[/img]
+
+[b]Apoiar este mod[/b]
+O tempo que dedico a isso é pago pelo software que escrevo na [url=https://hex.pro]Hex Pro[/url].
+[url=https://apps.hex.pro/pt-BR/sol?from=rimworld]Sol Alarm[/url]: O despertador que você não consegue enganar. iPhone · iPad · iOS 26.1+ · Android em breve. Em breve na App Store.
+[i]Uma olhada já me basta, e nem isso é obrigatório.[/i]
+
+[hr][/hr] 
+
 Confira meus outros mods:
 
 [h3][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3538863870]Melhoria Simples[/url][/h3]

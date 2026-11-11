@@ -62,6 +62,15 @@
 
 [hr][/hr] 
 
+[img]https://api.p.hex.pro/media/594118037b80ce4fd4aa267b93aa2ef4683a48fdd60453197538eac50bb14f74.png[/img]
+
+[b]このModへの支援について[/b]
+このModにかける時間は、[url=https://hex.pro]Hex Pro[/url] で作っているソフトウェアの収入でまかなっています。
+[url=https://apps.hex.pro/ja/sol?from=rimworld]Sol Alarm[/url]：ごまかせない目覚まし。iPhone · iPad · iOS 26.1 以降 · Android 版は近日公開、App Store で近日公開。
+お願いするのは見ていただくことだけで、本当に任意です。
+
+[hr][/hr] 
+
 私の他のModもチェックしてください：
 
 [h3][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3538863870]シンプル改善[/url][/h3]

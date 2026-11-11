@@ -62,6 +62,15 @@ Prosimy zgłaszać wszelkie problemy na https://github.com/Zei33/rimworld-chrono
 
 [hr][/hr] 
 
+[img]https://api.p.hex.pro/media/edaf6ac7e91050b8bd6e8ca738420973e637c8440a9024aba757c6ed9157d650.png[/img]
+
+[b]Wsparcie dla tego moda[/b]
+Za czas, który na to poświęcam, płaci oprogramowanie, które piszę w [url=https://hex.pro]Hex Pro[/url].
+[url=https://apps.hex.pro/sol?from=rimworld]Sol Alarm[/url]: Budzik, którego nie da się oszukać. iPhone · iPad · iOS 26.1+ · Wkrótce na Androida. Wkrótce w App Store.
+[i]Cała prośba to zajrzeć i naprawdę nie ma żadnego obowiązku.[/i]
+
+[hr][/hr] 
+
 Sprawdź moje inne mody:
 
 [h3][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3538863870]Prosta Poprawa[/url][/h3]

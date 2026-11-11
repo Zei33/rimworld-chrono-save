@@ -62,6 +62,15 @@
 
 [hr][/hr] 
 
+[img]https://api.p.hex.pro/media/7f97178305b26e4be868e2704678646b5567d45f6195e236c751517c42bee65c.png[/img]
+
+[b]Поддержка этого мода[/b]
+Время на это оплачивают программы, которые я пишу в [url=https://hex.pro]Hex Pro[/url].
+[url=https://apps.hex.pro/sol?from=rimworld]Sol Alarm[/url]: Будильник, который не обмануть. iPhone · iPad · iOS 26.1+ · Скоро на Android. Скоро в App Store.
+[i]Прошу только заглянуть, но это совершенно необязательно.[/i]
+
+[hr][/hr] 
+
 Ознакомьтесь с моими другими модами:
 
 [h3][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3538863870]Простое Улучшение[/url][/h3]
