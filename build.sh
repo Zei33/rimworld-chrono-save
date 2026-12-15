@@ -8,6 +8,22 @@ if [ -z "${RimWorldDir}" ]; then
   exit 1
 fi
 
+# Local mods sit beside the game's own Data folder, because GenFilePaths.GetOrCreateModsFolder
+# takes the parent of the data path. 1.6 and 1.7.4985 kept Data directly in RimWorldDir;
+# 1.7.5037 moved it into RimWorld.app, and with it the folder the game reads mods from.
+# RimWorldModsDir overrides the lookup.
+if [ -n "${RimWorldModsDir}" ]; then
+  MODS_DIR="${RimWorldModsDir}"
+elif [ -d "${RimWorldDir}/Data" ]; then
+  MODS_DIR="${RimWorldDir}/Mods"
+elif [ -d "${RimWorldDir}/RimWorld.app/Data" ]; then
+  MODS_DIR="${RimWorldDir}/RimWorld.app/Mods"
+else
+  echo "No Data folder in ${RimWorldDir} or its RimWorld.app, so the mods folder is unknown." >&2
+  echo "Set RimWorldModsDir to the folder the game reads local mods from." >&2
+  exit 1
+fi
+
 rm -Rf release
 dotnet build rimworld-chrono-save.sln -c Release
 mkdir -p release
@@ -33,6 +49,7 @@ cp -r 1.6/Languages release/1.6/Languages
 # was in the other two repos.
 find release/1.6/Languages -type f ! -name '*.xml' -delete
 
-rm -Rf "${RimWorldDir}/Mods/ChronoSave"
-cp -r release "${RimWorldDir}/Mods/ChronoSave"
+mkdir -p "${MODS_DIR}"
+rm -Rf "${MODS_DIR}/ChronoSave"
+cp -r release "${MODS_DIR}/ChronoSave"
 rm -Rf release
